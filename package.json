@@ -1,0 +1,34 @@
+{
+  "name": "residue-deletion-profile",
+  "version": "0.1.0",
+  "description": "Exact residue-class profiles after deleting each stride class",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "require": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "residue",
+    "modular-arithmetic",
+    "histogram",
+    "exact-arithmetic"
+  ]
+}
